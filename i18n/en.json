@@ -13,8 +13,6 @@
   "cta.discord": "Join our Discord",
   "trailer.kicker": "Watch",
   "trailer.title": "The trailer",
-  "trailer.soon": "Trailer coming soon",
-  "trailer.follow": "Join the Discord to see it first.",
   "gallery.kicker": "Screenshots",
   "gallery.title": "See the game",
   "gallery.sub": "Swipe through, tap a picture to see it full size.",
@@ -99,5 +97,8 @@
   "gallery.cap.line": "Hold the line",
   "gallery.cap.royal": "Royal looks",
   "gallery.alt.line": "A battle on open ground: grey spearmen, archers and cavalry hold their line against a red army with its general and starred elite troops",
-  "gallery.alt.royal": "Royal Edition looks in a desert battle: purple troops with golden helmets and war elephants face red troops with plumed helmets, each led by a general"
+  "gallery.alt.royal": "Royal Edition looks in a desert battle: purple troops with golden helmets and war elephants face red troops with plumed helmets, each led by a general",
+  "trailer.official": "Official trailer",
+  "trailer.coming": "Coming to Google Play on 5 December 2026",
+  "trailer.play": "Play the official Iron Ring trailer"
 }
