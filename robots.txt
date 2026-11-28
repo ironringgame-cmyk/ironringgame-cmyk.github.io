@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ironringgame-cmyk.github.io/sitemap.xml
+Sitemap: https://ironringgame.com/sitemap.xml

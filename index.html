@@ -6,20 +6,20 @@
 <title>Iron Ring · Historical strategy game for Android</title>
 <meta name="description" content="Rule an ancient kingdom. Lead armies. Every victory earned. Iron Ring is a historical strategy game with 21 kingdoms, real-time battles, sieges and sea battles, diplomacy and succession. Fully offline. Coming to Google Play on 5 December 2026.">
 <meta name="theme-color" content="#0A1622">
-<link rel="canonical" href="https://ironringgame-cmyk.github.io/">
+<link rel="canonical" href="https://ironringgame.com/">
 
 <!-- Sharing preview (Discord, Reddit, WhatsApp, X) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Iron Ring">
 <meta property="og:title" content="Iron Ring · Rule an ancient kingdom">
 <meta property="og:description" content="Rule an ancient kingdom. Lead armies. Every victory earned. Coming to Google Play on 5 December 2026.">
-<meta property="og:url" content="https://ironringgame-cmyk.github.io/">
-<meta property="og:image" content="https://ironringgame-cmyk.github.io/og-image.jpg">
+<meta property="og:url" content="https://ironringgame.com/">
+<meta property="og:image" content="https://ironringgame.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Iron Ring banner: a golden-helmeted general and a Roman soldier, both drawn as circles, beside the Iron Ring logo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ironringgame-cmyk.github.io/og-image.jpg">
+<meta name="twitter:image" content="https://ironringgame.com/og-image.jpg">
 
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -35,9 +35,9 @@
 <script>document.documentElement.className+=' js'</script>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Iron Ring","url":"https://ironringgame-cmyk.github.io/",
+{"@context":"https://schema.org","@type":"VideoGame","name":"Iron Ring","url":"https://ironringgame.com/",
  "description":"Historical strategy game: rule an ancient kingdom, lead armies in real-time battles, sieges and sea battles, and win through diplomacy, alliances and cunning. Fully offline.",
- "image":"https://ironringgame-cmyk.github.io/og-image.jpg","genre":["Strategy","Historical"],"gamePlatform":"Android","operatingSystem":"Android",
+ "image":"https://ironringgame.com/og-image.jpg","genre":["Strategy","Historical"],"gamePlatform":"Android","operatingSystem":"Android",
  "inLanguage":"en","publisher":{"@type":"Organization","name":"Iron Ring Games","email":"ironringgame@gmail.com"},
  "sameAs":["https://discord.gg/QAsu7wPNT2","https://www.reddit.com/user/IronRingDev/"]}
 </script>
@@ -107,21 +107,24 @@
       <p class="kicker" data-i18n="trailer.kicker">Watch</p>
       <h2 id="trailer-title" data-i18n="trailer.title">The trailer</h2>
     </header>
-    <!-- TRAILER: when you have a YouTube video, replace the <div class="trailer-ph">…</div> below with:
-         <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Iron Ring trailer" loading="lazy"
-                 allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+    <!-- TRAILER: nothing is loaded from YouTube until the visitor taps play; then the video plays inside this box
+         (privacy-friendly youtube-nocookie.com). To change the video, change data-video below. -->
     <div class="trailer rv">
-      <div class="trailer-ph">
+      <button class="trailer-ph" id="trailerBtn" type="button" data-video="QylGpr6jg7o" aria-label="Play the official Iron Ring trailer">
         <picture>
           <source srcset="img/trailer-poster.webp" type="image/webp">
-          <img src="img/trailer-poster.jpg" width="1280" height="576" loading="lazy" decoding="async" alt="Aeteren troops camped on a beach beside their war galleys">
+          <img src="img/trailer-poster.jpg" width="1280" height="576" loading="lazy" decoding="async" alt="">
         </picture>
-        <div class="trailer-msg">
+        <span class="trailer-msg">
           <span class="play-ring" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
-          <b data-i18n="trailer.soon">Trailer coming soon</b>
-          <small data-i18n="trailer.follow">Join the Discord to see it first.</small>
-        </div>
-      </div>
+          <b data-i18n="trailer.official">Official trailer</b>
+        </span>
+      </button>
+    </div>
+    <div class="trailer-under rv">
+      <p data-i18n="trailer.coming">Coming to Google Play on 5 December 2026</p>
+      <a class="btn btn-discord btn-sm" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-discord"/></svg><span data-i18n="cta.discord">Join our Discord</span></a>
     </div>
   </div>
 </section>
