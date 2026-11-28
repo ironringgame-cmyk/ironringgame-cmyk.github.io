@@ -38,6 +38,18 @@
     track.innerHTML=half+half;
   }
 
+  /* ---- trailer: load the YouTube player only after a tap, and play it inside the box ---- */
+  var tb=$('#trailerBtn');
+  if(tb){ tb.addEventListener('click',function(){
+    var id=tb.dataset.video, f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';
+    f.title=(window.I18N&&I18N.t('trailer.official'))||'Official trailer';
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.setAttribute('allowfullscreen','');
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    tb.replaceWith(f); f.focus();
+  }); }
+
   /* ---- gallery ---- */
   var gt=$('#galTrack'), items=$$('.gal-item',gt), dotsEl=$('#galDots');
   dotsEl.innerHTML=items.map(function(){return '<i></i>';}).join('');
