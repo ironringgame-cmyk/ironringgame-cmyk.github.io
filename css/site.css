@@ -162,15 +162,21 @@ ul{margin:0;padding:0;list-style:none}
 .cul .insp{color:var(--gold);font-weight:600;font-size:.92rem;letter-spacing:.06em;text-transform:uppercase;margin:-2px 0 8px}
 
 /* ---------- trailer ---------- */
-.trailer{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:1px solid var(--border);background:var(--panel);box-shadow:0 40px 80px -50px #000}
+.trailer{position:relative;aspect-ratio:16/9;max-width:calc((100svh - 96px) * 16 / 9);margin-inline:auto;border-radius:var(--r);overflow:hidden;border:1px solid var(--border);background:var(--panel);box-shadow:0 40px 80px -50px #000}
 .trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .trailer-ph,.trailer-ph picture,.trailer-ph img{position:absolute;inset:0;width:100%;height:100%}
-.trailer-ph img{object-fit:cover;filter:saturate(.75) brightness(.55)}
+.trailer-ph{display:block;padding:0;border:0;cursor:pointer;color:var(--text);font:inherit;text-align:center}
+.trailer-ph:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.trailer-ph:hover .play-ring,.trailer-ph:focus-visible .play-ring{transform:scale(1.08);background:rgba(232,195,106,.18);box-shadow:0 0 0 8px rgba(232,195,106,.12)}
+.trailer-ph:hover img{filter:saturate(.85) brightness(.62)}
+.trailer-under{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;margin-top:20px;text-align:center}
+.trailer-under p{color:var(--soft);font-size:.98rem}
+.trailer-ph img{object-fit:cover;filter:saturate(.75) brightness(.55);transition:filter .4s}
 .trailer-msg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:20px;
   background:radial-gradient(ellipse at center,rgba(10,22,34,.2),rgba(10,22,34,.75))}
 .trailer-msg b{font-family:var(--serif);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:600}
 .trailer-msg small{color:var(--soft);font-size:1rem}
-.play-ring{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--gold);color:var(--gold);background:rgba(10,22,34,.55);margin-bottom:6px}
+.play-ring{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--gold);color:var(--gold);background:rgba(10,22,34,.55);margin-bottom:6px;transition:transform .35s var(--ease),background-color .3s,box-shadow .35s}
 .play-ring svg{width:34px;height:34px;margin-left:4px}
 
 /* ---------- gallery ---------- */
