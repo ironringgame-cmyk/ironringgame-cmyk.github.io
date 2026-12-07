@@ -226,7 +226,7 @@ ul{margin:0;padding:0;list-style:none}
 .gp-badge{display:inline-flex;align-items:center;justify-content:center;line-height:0;border-radius:10px;transition:transform .35s var(--ease)}
 .gp-badge img{display:block;width:auto;max-width:none}
 .gp-badge:hover{transform:translateY(-2px)}
-.gp-text{display:none}
+.gp-text[hidden]{display:none}
 .gp-fallback{line-height:1.2}
 .gp-fallback .gp-text{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:10px;background:#000;color:#fff;font-weight:700;border:1px solid #a6a6a6;white-space:nowrap}
 .gp-hero img{height:86px}
@@ -238,11 +238,12 @@ ul{margin:0;padding:0;list-style:none}
 .foot{border-top:1px solid var(--border);background:#08121c;padding:44px 0 36px}
 .foot-in{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
 .foot-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 28px}
-.foot-social{display:flex;gap:14px}
-.soc{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--border);background:var(--panel);color:var(--soft);transition:color .3s,border-color .3s,transform .35s var(--ease),background-color .3s}
-.soc svg{width:24px;height:24px}
+.foot-social{display:flex;align-items:center;gap:8px;margin:0;padding:0;list-style:none}
+.soc{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--border);background:var(--panel);color:var(--soft);transition:color .3s,border-color .3s,transform .35s var(--ease),background-color .3s}
+.soc svg{width:20px;height:20px}
 .soc:hover{color:var(--text);border-color:var(--teal);transform:translateY(-3px)}
-.foot-contact{color:var(--soft)}
+.foot-contact{color:var(--soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px}
+.foot-contact p{margin:0}
 .foot-contact a{font-weight:600}
 .foot-links{display:flex;flex-wrap:wrap;gap:4px 8px}
 .foot-links a{color:var(--soft);padding:10px 10px;text-decoration:none;font-weight:600}
