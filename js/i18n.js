@@ -5,7 +5,7 @@
      2. Translate the text on the right of each line. Keep the keys on the left unchanged.
      3. Add the language to LANGUAGES below, e.g.  de: "Deutsch",
    The site then picks the visitor's phone/browser language automatically and shows a language menu in the footer.
-   A link like https://ironringgame-cmyk.github.io/?lang=de opens a specific language. */
+   A link like https://ironringgame.com/?lang=de opens a specific language. */
 (function(){
   var LANGUAGES = { en: "English" };          // add more here, e.g.  de: "Deutsch", fr: "Français"
   var RTL = ['ar','he','fa','ur'];
