@@ -36,7 +36,7 @@
 <link rel="preload" href="fonts/sourcesans3-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/logo-560.webp" as="image" type="image/webp" media="(max-width: 700px)">
 <link rel="preload" href="img/logo.webp" as="image" type="image/webp" media="(min-width: 701px)">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=20261208">
 <script>document.documentElement.className+=' js'</script>
 
 <script type="application/ld+json">
@@ -60,7 +60,7 @@
       <a href="#world" data-i18n="nav.world">The world</a>
       <a href="#community" data-i18n="nav.community">Community</a>
     </nav>
-    <a class="gp-badge gp-bar" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="124" height="48" alt="Get it on Google Play" onerror="this.parentNode.classList.add('gp-fallback');this.remove()"><span class="gp-text">Get it on Google Play</span></a>
+    <a class="gp-badge gp-bar" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="124" height="48" alt="Get it on Google Play" onerror="var a=this.parentNode;a.classList.add('gp-fallback');a.lastChild.hidden=false;this.remove()"><span class="gp-text" hidden>Get it on Google Play</span></a>
     <a class="btn btn-discord btn-sm bar-discord" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener">
       <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-discord"/></svg><span data-i18n="cta.discord_short">Discord</span></a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><span class="sr" data-i18n="nav.menu">Menu</span><i></i></button>
@@ -84,7 +84,7 @@
     <p class="pitch" data-i18n="hero.pitch">Rule an ancient kingdom. Lead armies. Every victory earned.</p>
     <div class="hero-cta">
       <p class="out-now" data-i18n="hero.out">Out now on Google Play</p>
-      <a class="gp-badge gp-hero" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="222" height="86" alt="Get it on Google Play" onerror="this.parentNode.classList.add('gp-fallback');this.remove()"><span class="gp-text">Get it on Google Play</span></a>
+      <a class="gp-badge gp-hero" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="222" height="86" alt="Get it on Google Play" onerror="var a=this.parentNode;a.classList.add('gp-fallback');a.lastChild.hidden=false;this.remove()"><span class="gp-text" hidden>Get it on Google Play</span></a>
       <a class="btn btn-discord" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener">
         <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-discord"/></svg><span data-i18n="cta.discord">Join our Discord</span></a>
     </div>
@@ -339,14 +339,16 @@
   <div class="wrap foot-in">
     <div class="foot-top">
       <a class="brand" href="#top"><img src="img/icon-96.webp" width="36" height="36" alt="" loading="lazy"><span>Iron Ring</span></a>
-      <a class="gp-badge gp-foot" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="165" height="64" alt="Get it on Google Play" onerror="this.parentNode.classList.add('gp-fallback');this.remove()"><span class="gp-text">Get it on Google Play</span></a>
+      <a class="gp-badge gp-foot" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="165" height="64" alt="Get it on Google Play" onerror="var a=this.parentNode;a.classList.add('gp-fallback');a.lastChild.hidden=false;this.remove()"><span class="gp-text" hidden>Get it on Google Play</span></a>
     </div>
-    <ul class="foot-social" aria-label="Iron Ring online">
-      <li><a class="soc" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg></a></li>
-      <li><a class="soc" href="https://reddit.com/r/IronRingGame" target="_blank" rel="noopener" aria-label="Reddit: r/IronRingGame"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reddit"/></svg></a></li>
-      <li><a class="soc" href="https://www.youtube.com/channel/UCHSnmlOpK1vYVAaxZaJvsbA" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
-    </ul>
-    <p class="foot-contact"><span data-i18n="footer.contactLabel">Contact:</span> <a href="mailto:ironringgame@gmail.com">ironringgame@gmail.com</a></p>
+    <div class="foot-contact">
+      <p><span data-i18n="footer.contactLabel">Contact:</span> <a href="mailto:ironringgame@gmail.com">ironringgame@gmail.com</a></p>
+      <ul class="foot-social" aria-label="Iron Ring online">
+        <li><a class="soc" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener" aria-label="Discord"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg></a></li>
+        <li><a class="soc" href="https://reddit.com/r/IronRingGame" target="_blank" rel="noopener" aria-label="Reddit: r/IronRingGame"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reddit"/></svg></a></li>
+        <li><a class="soc" href="https://www.youtube.com/channel/UCHSnmlOpK1vYVAaxZaJvsbA" target="_blank" rel="noopener" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+      </ul>
+    </div>
     <nav class="foot-links" aria-label="Footer">
       <a href="https://sites.google.com/view/ironring-privacy" target="_blank" rel="noopener" data-i18n="footer.privacy">Privacy policy</a>
     </nav>
@@ -383,8 +385,8 @@
   <symbol id="i-coin" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="7" opacity=".55"/><path d="M16 12v8M13.5 14.5h5"/></g></symbol>
 </svg>
 
-<script src="js/i18n.js" defer></script>
-<script src="js/sea.js" defer></script>
-<script src="js/site.js" defer></script>
+<script src="js/i18n.js?v=20261208" defer></script>
+<script src="js/sea.js?v=20261208" defer></script>
+<script src="js/site.js?v=20261208" defer></script>
 </body>
 </html>
