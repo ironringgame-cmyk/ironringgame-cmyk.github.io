@@ -4,22 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Iron Ring · Historical strategy game for Android</title>
-<meta name="description" content="Rule an ancient kingdom. Lead armies. Every victory earned. Iron Ring is a historical strategy game with 21 kingdoms, real-time battles, sieges and sea battles, diplomacy and succession. Fully offline. Coming to Google Play on 5 December 2026.">
+<meta name="description" content="Rule an ancient kingdom. Lead armies. Every victory earned. Iron Ring is a historical strategy game for Android with 21 kingdoms, real-time battles, sieges and sea battles, diplomacy and succession. Fully offline. Out now on Google Play.">
 <meta name="theme-color" content="#0A1622">
 <link rel="canonical" href="https://ironringgame.com/">
+<link rel="preconnect" href="https://play.google.com">
 
 <!-- Sharing preview (Discord, Reddit, WhatsApp, X) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Iron Ring">
-<meta property="og:title" content="Iron Ring · Rule an ancient kingdom">
-<meta property="og:description" content="Rule an ancient kingdom. Lead armies. Every victory earned. Coming to Google Play on 5 December 2026.">
-<meta property="og:url" content="https://ironringgame.com/">
-<meta property="og:image" content="https://ironringgame.com/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Iron Ring banner: a golden-helmeted general and a Roman soldier, both drawn as circles, beside the Iron Ring logo">
+<meta property="og:title" content="Iron Ring – Historical strategy for Android">
+<meta property="og:description" content="Rule an ancient kingdom, lead your armies in real-time battles, sieges and sea battles, and win through diplomacy and cunning. Out now on Google Play.">
+<meta property="og:url" content="https://ironringgame.com">
+<meta property="og:image" content="https://ironringgame.com/feature-graphic.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="The Iron Ring logo: a riveted iron ring with two eyes above the words IRON RING">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ironringgame.com/og-image.jpg">
+<meta name="twitter:title" content="Iron Ring – Historical strategy for Android">
+<meta name="twitter:description" content="Rule an ancient kingdom, lead your armies in real-time battles, sieges and sea battles, and win through diplomacy and cunning. Out now on Google Play.">
+<meta name="twitter:image" content="https://ironringgame.com/feature-graphic.png">
+<meta name="twitter:image:alt" content="The Iron Ring logo: a riveted iron ring with two eyes above the words IRON RING">
 
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -35,11 +40,7 @@
 <script>document.documentElement.className+=' js'</script>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Iron Ring","url":"https://ironringgame.com/",
- "description":"Historical strategy game: rule an ancient kingdom, lead armies in real-time battles, sieges and sea battles, and win through diplomacy, alliances and cunning. Fully offline.",
- "image":"https://ironringgame.com/og-image.jpg","genre":["Strategy","Historical"],"gamePlatform":"Android","operatingSystem":"Android",
- "inLanguage":"en","publisher":{"@type":"Organization","name":"Iron Ring Games","email":"ironringgame@gmail.com"},
- "sameAs":["https://discord.gg/QAsu7wPNT2","https://www.reddit.com/user/IronRingDev/"]}
+{"@context": "https://schema.org", "@type": "VideoGame", "name": "Iron Ring", "url": "https://ironringgame.com/", "description": "Historical strategy game: rule an ancient kingdom, lead armies in real-time battles, sieges and sea battles, and win through diplomacy, alliances and cunning. Fully offline.", "image": "https://ironringgame.com/feature-graphic.png", "genre": ["Strategy", "Historical"], "gamePlatform": "Android", "operatingSystem": "Android", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Iron Ring Games", "email": "ironringgame@gmail.com"}, "sameAs": ["https://discord.gg/QAsu7wPNT2", "https://reddit.com/r/IronRingGame", "https://www.youtube.com/channel/UCHSnmlOpK1vYVAaxZaJvsbA"], "installUrl": "https://play.google.com/store/apps/details?id=com.ironring.game", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.ironring.game"}}
 </script>
 </head>
 <body>
@@ -59,6 +60,7 @@
       <a href="#world" data-i18n="nav.world">The world</a>
       <a href="#community" data-i18n="nav.community">Community</a>
     </nav>
+    <a class="gp-badge gp-bar" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="124" height="48" alt="Get it on Google Play" onerror="this.parentNode.classList.add('gp-fallback');this.remove()"><span class="gp-text">Get it on Google Play</span></a>
     <a class="btn btn-discord btn-sm bar-discord" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener">
       <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-discord"/></svg><span data-i18n="cta.discord_short">Discord</span></a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><span class="sr" data-i18n="nav.menu">Menu</span><i></i></button>
@@ -81,13 +83,8 @@
     </h1>
     <p class="pitch" data-i18n="hero.pitch">Rule an ancient kingdom. Lead armies. Every victory earned.</p>
     <div class="hero-cta">
-      <!-- GOOGLE PLAY: when the game is live, replace this whole <a> with the official
-           "Get it on Google Play" badge from https://play.google.com/intl/en_us/badges/
-           and point href to your Play Store page. -->
-      <a class="play-badge" id="playBadge" href="#community" aria-label="Coming to Google Play on 5 December 2026">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-calendar"/></svg>
-        <span><small data-i18n="hero.coming">Coming to Google Play</small><b data-i18n="hero.date">5 December 2026</b></span>
-      </a>
+      <p class="out-now" data-i18n="hero.out">Out now on Google Play</p>
+      <a class="gp-badge gp-hero" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="222" height="86" alt="Get it on Google Play" onerror="this.parentNode.classList.add('gp-fallback');this.remove()"><span class="gp-text">Get it on Google Play</span></a>
       <a class="btn btn-discord" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener">
         <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-discord"/></svg><span data-i18n="cta.discord">Join our Discord</span></a>
     </div>
@@ -122,7 +119,7 @@
       </button>
     </div>
     <div class="trailer-under rv">
-      <p data-i18n="trailer.coming">Coming to Google Play on 5 December 2026</p>
+      <p data-i18n="trailer.out">Out now on Google Play</p>
       <a class="btn btn-discord btn-sm" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener">
         <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-discord"/></svg><span data-i18n="cta.discord">Join our Discord</span></a>
     </div>
@@ -327,7 +324,7 @@
         <a class="btn btn-discord" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener"><span data-i18n="cta.discord">Join our Discord</span></a></li>
       <li class="card rv"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="color:#ff7a45"><use href="#i-reddit"/></svg>
         <h3>Reddit</h3><p data-i18n="community.reddit">Follow development posts and screenshots.</p>
-        <a class="btn btn-line" href="https://www.reddit.com/user/IronRingDev/" target="_blank" rel="noopener">u/IronRingDev</a></li>
+        <a class="btn btn-line" href="https://reddit.com/r/IronRingGame" target="_blank" rel="noopener">r/IronRingGame</a></li>
       <li class="card rv"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><use href="#i-mail"/></svg>
         <h3 data-i18n="community.contact">Contact</h3><p data-i18n="community.mail">Questions, press or partnerships: write to us.</p>
         <a class="btn btn-line mail" href="mailto:ironringgame@gmail.com">ironringgame@gmail.com</a></li>
@@ -340,15 +337,21 @@
 <!-- ============ FOOTER ============ -->
 <footer class="foot">
   <div class="wrap foot-in">
-    <a class="brand" href="#top"><img src="img/icon-96.webp" width="36" height="36" alt="" loading="lazy"><span>Iron Ring</span></a>
+    <div class="foot-top">
+      <a class="brand" href="#top"><img src="img/icon-96.webp" width="36" height="36" alt="" loading="lazy"><span>Iron Ring</span></a>
+      <a class="gp-badge gp-foot" href="https://play.google.com/store/apps/details?id=com.ironring.game" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="165" height="64" alt="Get it on Google Play" onerror="this.parentNode.classList.add('gp-fallback');this.remove()"><span class="gp-text">Get it on Google Play</span></a>
+    </div>
+    <ul class="foot-social" aria-label="Iron Ring online">
+      <li><a class="soc" href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg></a></li>
+      <li><a class="soc" href="https://reddit.com/r/IronRingGame" target="_blank" rel="noopener" aria-label="Reddit: r/IronRingGame"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reddit"/></svg></a></li>
+      <li><a class="soc" href="https://www.youtube.com/channel/UCHSnmlOpK1vYVAaxZaJvsbA" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+    </ul>
+    <p class="foot-contact"><span data-i18n="footer.contactLabel">Contact:</span> <a href="mailto:ironringgame@gmail.com">ironringgame@gmail.com</a></p>
     <nav class="foot-links" aria-label="Footer">
       <a href="https://sites.google.com/view/ironring-privacy" target="_blank" rel="noopener" data-i18n="footer.privacy">Privacy policy</a>
-      <a href="https://discord.gg/QAsu7wPNT2" target="_blank" rel="noopener">Discord</a>
-      <a href="https://www.reddit.com/user/IronRingDev/" target="_blank" rel="noopener">Reddit</a>
-      <a href="mailto:ironringgame@gmail.com" data-i18n="footer.contact">Contact</a>
     </nav>
     <div class="lang-pick" id="langPick" hidden></div>
-    <p class="copy-r" data-i18n="footer.copy">© 2026 Iron Ring Games. All rights reserved.</p>
+    <p class="copy-r"><span data-i18n="footer.copy">© 2026 Iron Ring Games. All rights reserved.</span><br><small data-i18n="footer.tm">Google Play and the Google Play logo are trademarks of Google LLC.</small></p>
   </div>
 </footer>
 
@@ -365,6 +368,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.6 5.3A17 17 0 0 0 15.4 4l-.5 1.1a15.7 15.7 0 0 0-5.8 0L8.6 4a17 17 0 0 0-4.2 1.3C1.7 9.3 1 13.2 1.3 17a17 17 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12.2 12.2 0 0 0 11.4 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.3-3.1-11.7zM8.7 14.7c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm6.6 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z"/></symbol>
   <symbol id="i-reddit" viewBox="0 0 24 24"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.8-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-.9l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.8 10.8 0 0 0-5.9 1.8A2.2 2.2 0 1 0 3.3 14a4.3 4.3 0 0 0 0 .7c0 3.4 3.9 6.1 8.7 6.1s8.7-2.7 8.7-6.1a4.3 4.3 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.6 13.7a1.6 1.6 0 1 1 1.6 1.6 1.6 1.6 0 0 1-1.6-1.6zm8.8 4.2a5.8 5.8 0 0 1-4.4 1.4 5.8 5.8 0 0 1-4.4-1.4.4.4 0 0 1 .6-.6 5 5 0 0 0 3.8 1.1 5 5 0 0 0 3.8-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 1.6-1.6 1.6 1.6 0 0 1-1.6 1.6z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.4 3.1z"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.8 6.5 12 13l8.2-6.5"/></g></symbol>
   <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.6" fill="currentColor" stroke="none"/></g></symbol>
   <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></g></symbol>
