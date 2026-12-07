@@ -8,8 +8,6 @@
   "cta.discord_short": "Discord",
   "nav.menu": "Menu",
   "hero.pitch": "Rule an ancient kingdom. Lead armies. Every victory earned.",
-  "hero.coming": "Coming to Google Play",
-  "hero.date": "5 December 2026",
   "cta.discord": "Join our Discord",
   "trailer.kicker": "Watch",
   "trailer.title": "The trailer",
@@ -52,7 +50,6 @@
   "community.contact": "Contact",
   "community.mail": "Questions, press or partnerships: write to us.",
   "footer.privacy": "Privacy policy",
-  "footer.contact": "Contact",
   "footer.copy": "© 2026 Iron Ring Games. All rights reserved.",
   "gallery.alt.map": "The world map: the kingdoms of Iron Ring in their colours across two continents and the islands, with their cities and villages",
   "gallery.alt.city": "City close-up of Sarissapolis: the map around the city, with walls and a city charter to build and troops to recruit",
@@ -99,6 +96,9 @@
   "gallery.alt.line": "A battle on open ground: grey spearmen, archers and cavalry hold their line against a red army with its general and starred elite troops",
   "gallery.alt.royal": "Royal Edition looks in a desert battle: purple troops with golden helmets and war elephants face red troops with plumed helmets, each led by a general",
   "trailer.official": "Official trailer",
-  "trailer.coming": "Coming to Google Play on 5 December 2026",
-  "trailer.play": "Play the official Iron Ring trailer"
+  "trailer.play": "Play the official Iron Ring trailer",
+  "hero.out": "Out now on Google Play",
+  "trailer.out": "Out now on Google Play",
+  "footer.contactLabel": "Contact:",
+  "footer.tm": "Google Play and the Google Play logo are trademarks of Google LLC."
 }
