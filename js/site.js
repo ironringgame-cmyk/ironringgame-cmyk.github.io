@@ -33,8 +33,8 @@
   var ARMIES=['rome','carthage','greeks','macedon','epirus','persia','mongols','chinese','goths','caliphate'];
   var track=$('#marchTrack');
   if(track){
-    var half=ARMIES.map(function(a){return '<picture><source srcset="img/troops/'+a+'-march.webp" type="image/webp">'+
-      '<img class="formation" src="img/troops/'+a+'-march.png" width="434" height="136" alt="" decoding="async"></picture>';}).join('');
+    var half=ARMIES.map(function(a){return '<picture><source srcset="img/troops/'+a+'-march.webp?v=20261218c" type="image/webp">'+
+      '<img class="formation" src="img/troops/'+a+'-march.png?v=20261218c" width="434" height="136" alt="" decoding="async"></picture>';}).join('');
     track.innerHTML=half+half;
   }
 
